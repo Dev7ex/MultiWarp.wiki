@@ -1,6 +1,6 @@
 ![multiwarp-icon](https://github.com/Dev7ex/MultiWarp/blob/main/resources/images/icon.png)
 
-## MultiWorld
+## MultiWarp
 
 ## Getting Started
 - [Introduction](Home)
