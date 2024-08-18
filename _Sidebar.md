@@ -1,1 +1,35 @@
 ![multiwarp-icon](https://github.com/Dev7ex/MultiWarp/blob/main/resources/images/icon.png)
+
+## MultiWorld
+
+## Getting Started
+- [Introduction](Home)
+- [Installation Guide](Installation-Guide)
+- [Basic Setup](Basic-Setup)
+
+## Configuration
+- [Configuration File](Configuration-File)
+- [World Management](World-Management)
+- [Permissions](Permissions)
+
+## Commands
+- [Commands](Commands)
+
+## Features
+- [World Linking](World-Linking)
+
+## Troubleshooting
+- [Common Issues](Common-Issues)
+- [FAQ](FAQ)
+- [Support](Support)
+
+## Development
+- [Contributing](Contributing)
+- [API Documentation](API-Documentation)
+
+## Changelog
+- [Release Notes](Release-Notes)
+
+## Community
+- [Discussion](https://www.spigotmc.org/threads/multiworld-bukkit.506959/)
+- [Feature Requests](https://github.com/Dev7ex/MultiWorld/issues/new)
