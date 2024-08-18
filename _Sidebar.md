@@ -1,5 +1,7 @@
 ![multiwarp-icon](https://github.com/Dev7ex/MultiWarp/blob/main/resources/images/icon.png)
 
+[<p align="center"><img src="https://github.com/Dev7ex/MultiWarp/blob/main/resources/images/icon.png" width="85" height="85" title="multiwarp-icon"></p>](Home)
+
 ## MultiWarp
 
 ## Getting Started
